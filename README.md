@@ -1,4 +1,13 @@
 # filament-startpage
+
+A startpage package for Filament v4.
+
+## Requirements
+
+- PHP ^8.2
+- Filament ^4.0
+- Tailwind CSS ^4.0
+
 ## Installation
 ```bash
 composer require learnkit/filament-startpage
